@@ -24,8 +24,6 @@
 I build **lightweight, original Android applications** from scratch—focused on tactile interfaces, frosted glass aesthetics, AMOLED contrast, and sub-5 MB footprints without unnecessary bloat.
 
 - **Flagship Project:** Creator of **[Bluma Browser](https://github.com/JHayDEr21)**, an editorial-grade Android browser built with Jetpack Compose featuring a custom *Terracota Etérea* design system, live DOM translation, and a tonal Material You color engine.
-- **Open Source & Vector Art:** Contributor to **[Lawnicons](https://github.com/LawnchairLauncher/lawnicons)**, crafting crisp monochrome vector icons in Inkscape.
-- **Beyond the Screen:** National finalist and regional medalist in competitive mathematics (**ONEM**, **CONAMAT**, **Canguro Matemático**), applying algorithmic logic and pattern recognition to software architecture.
 
 ---
 
@@ -34,7 +32,6 @@ I build **lightweight, original Android applications** from scratch—focused on
 | Project | Focus | Stack |
 | :--- | :--- | :--- |
 | **[Bluma Browser](https://github.com/JHayDEr21)** | Lightweight Android browser (`< 5 MB`) with editorial typography, floating pill navigation, in-page DOM translation & smart downloads | `Kotlin` · `Jetpack Compose` · `WebView` |
-| **Lawnicons Contributions** | Monochrome adaptive vector icons designed with strict grid geometry | `Inkscape` · `SVG` · `Material You` |
 | **Android Utility Suite** | Minimalist local-first productivity tools with custom dark AMOLED & frosted glass UI | `Kotlin` · `Material 3 Expressive` |
 
 ---
