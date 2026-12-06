@@ -1,18 +1,61 @@
-# 💫 About Me:
-🔭 I’m currently working on Open-source Android apps and performance optimizations.<br><br>👯 I’m looking to collaborate on Android customization and lightweight open-source tools.<br><br>🤝 I’m looking for help with App optimization and clean architecture.<br><br>🌱 I’m currently learning Android development and UI/UX.<br><br>💬 Ask me about Open-source Android forks and app customization.<br><br>⚡ Fun fact I spend more time tweaking and optimizing apps than actually using them.
+<div align="center">
 
+  
 
-## 🌐 Socials:
-[![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@.jhayder) 
+  <h1>Jhayder <code>@JHayDEr21</code></h1>
 
-# 💻 Tech Stack:
-![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![WebGL](https://img.shields.io/badge/WebGL-990000?logo=webgl&logoColor=white&style=for-the-badge) ![Webpack](https://img.shields.io/badge/webpack-%238DD6F9.svg?style=for-the-badge&logo=webpack&logoColor=black) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Krita](https://img.shields.io/badge/Krita-203759?style=for-the-badge&logo=krita&logoColor=EEF37B) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom&logoColor=white) ![Adobe XD](https://img.shields.io/badge/Adobe%20XD-470137?style=for-the-badge&logo=Adobe%20XD&logoColor=#FF61F6)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=JHayDEr21&theme=vue-dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=JHayDEr21&theme=vue-dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=JHayDEr21&theme=vue-dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+  <p>
+    <em>Indie Android Developer · UI/UX & Vector Designer · Competitive Math</em>
+  </p>
+
+  <p>
+    <img src="https://img.shields.io/badge/Peru-161210?style=for-the-badge&logoColor=F4F1EA" alt="Peru" />
+    <img src="https://img.shields.io/badge/Kotlin_%26_Compose-D97757?style=for-the-badge&logo=kotlin&logoColor=161210" alt="Kotlin & Compose" />
+    <img src="https://img.shields.io/badge/Arch_Linux-161210?style=for-the-badge&logo=archlinux&logoColor=E8A87C" alt="Arch Linux" />
+    <img src="https://img.shields.io/badge/Inkscape_SVG-161210?style=for-the-badge&logo=inkscape&logoColor=E8A87C" alt="Inkscape" />
+  </p>
+
+</div>
 
 ---
-[![](https://komarev.com/ghpvc/?username=JHayDEr21&icon=2&color=12)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### About Me
+
+I build **lightweight, original Android applications** from scratch—focused on tactile interfaces, frosted glass aesthetics, AMOLED contrast, and sub-5 MB footprints without unnecessary bloat.
+
+- **Flagship Project:** Creator of **[Bluma Browser](https://github.com/JHayDEr21)**, an editorial-grade Android browser built with Jetpack Compose featuring a custom *Terracota Etérea* design system, live DOM translation, and a tonal Material You color engine.
+- **Open Source & Vector Art:** Contributor to **[Lawnicons](https://github.com/LawnchairLauncher/lawnicons)**, crafting crisp monochrome vector icons in Inkscape.
+- **Beyond the Screen:** National finalist and regional medalist in competitive mathematics (**ONEM**, **CONAMAT**, **Canguro Matemático**), applying algorithmic logic and pattern recognition to software architecture.
+
+---
+
+### Featured Work
+
+| Project | Focus | Stack |
+| :--- | :--- | :--- |
+| **[Bluma Browser](https://github.com/JHayDEr21)** | Lightweight Android browser (`< 5 MB`) with editorial typography, floating pill navigation, in-page DOM translation & smart downloads | `Kotlin` · `Jetpack Compose` · `WebView` |
+| **Lawnicons Contributions** | Monochrome adaptive vector icons designed with strict grid geometry | `Inkscape` · `SVG` · `Material You` |
+| **Android Utility Suite** | Minimalist local-first productivity tools with custom dark AMOLED & frosted glass UI | `Kotlin` · `Material 3 Expressive` |
+
+---
+
+### Core Stack & Environment
+
+<p>
+  <img src="https://img.shields.io/badge/Kotlin-161210?style=flat-square&logo=kotlin&logoColor=D97757" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/Jetpack_Compose-161210?style=flat-square&logo=jetpackcompose&logoColor=E8A87C" alt="Jetpack Compose" />
+  <img src="https://img.shields.io/badge/Android_SDK-161210?style=flat-square&logo=android&logoColor=D97757" alt="Android" />
+  <img src="https://img.shields.io/badge/Java-161210?style=flat-square&logo=openjdk&logoColor=E8A87C" alt="Java" />
+  <img src="https://img.shields.io/badge/Python-161210?style=flat-square&logo=python&logoColor=D97757" alt="Python" />
+  <img src="https://img.shields.io/badge/HTML_%2F_CSS_%2F_JS-161210?style=flat-square&logo=javascript&logoColor=E8A87C" alt="Web" />
+  <img src="https://img.shields.io/badge/Git_%26_GitHub_Actions-161210?style=flat-square&logo=githubactions&logoColor=D97757" alt="CI/CD" />
+</p>
+
+- **Daily Environment:** Arch Linux (`Hyprland` / `GNOME`) & Windows 11 · VS Code · Inkscape.
+- **Design Language:** *Terracota Etérea*, Material 3 Expressive, Newsreader & SF Mono typography, and true `#000000` AMOLED surfaces.
+
+---
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=JHayDEr21&show_icons=true&hide_border=true&bg_color=161210&title_color=D97757&text_color=F4F1EA&icon_color=E8A87C" alt="GitHub Stats" />
+</div>
